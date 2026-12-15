@@ -1,21 +1,20 @@
-A phase coherence analyzer for EEG data.
+PhaseScope -- Phase: Is it in sync?
 
-Computes the Kuramoto order parameter and pairwise phase coherence between
-channels of an EEG recording. All processing is local — no network, no upload.
+An EEG phase-coherence analyzer for recorded files. Load a CSV or EDF
+recording, pick a frequency band (delta, theta, alpha, beta, gamma), and
+PhaseScope computes the pairwise phase-coherence matrix and the Kuramoto
+order parameter r(t) timeline -- entirely on the phone.
 
 Features:
+* CSV and EDF loading via the system file picker
+* Butterworth bandpass + Hilbert instantaneous phase
+* N x N coherence matrix and r(t) timeline
+* CSV export via the share sheet
+* No permissions: no INTERNET, no account, no ads, nothing uploaded
 
-* Load EEG data from CSV or EDF files
-* Frequency band selection (delta, theta, alpha, beta, gamma)
-* 4th-order Butterworth bandpass filter
-* Hilbert-transform instantaneous phase
-* Pairwise phase coherence matrix (N x N)
-* Kuramoto order parameter r(t) timeline
-* Export results as CSV
-
-This app does NOT request the INTERNET permission.
-
-Status: research and educational tool. Not a medical device. Does not
-diagnose, treat, cure, or prevent any condition.
+Notes: CSV without a time column is assumed to be 256 Hz. Plain EDF only
+(EDF+ annotations are not interpreted); signals are assumed to share one
+sample rate. Research and educational tool only: not a medical device; do
+not use for clinical decisions.
 
 License: GPL-3.0-or-later

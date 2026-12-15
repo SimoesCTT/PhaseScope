@@ -24,8 +24,8 @@ android {
         applicationId = "com.simoesctt.phasescope"
         minSdk = 24
         targetSdk = 34
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.0.4"
     }
 
     signingConfigs {
@@ -60,4 +60,6 @@ dependencies {
 
     // FFT for phase computation
     implementation("com.github.wendykierp:JTransforms:3.1")
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1")
+    testImplementation("junit:junit:4.13.2")
 }

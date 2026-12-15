@@ -1,0 +1,4 @@
+Version 1.0.4
+* Clearer file-format notes (CSV sample-rate assumption, EDF limits)
+* Unit tests for the coherence engine, run in CI
+* Phase family branding: "Is it in sync?"
