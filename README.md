@@ -1,5 +1,11 @@
 # PhaseScope — Phase: Is it in sync?
 
+
+<!-- payhip-funnel -->
+> **▶ Get PhaseScope ready to use:** [Buy on Payhip — instant download](https://payhip.com/b/FHU6s?utm_source=github&utm_medium=readme&utm_campaign=PhaseScope) · Support: amexsimoes@gmail.com
+> Prefer building from source? This repo has you covered — see the install/build docs below.
+<!-- /payhip-funnel -->
+
 **An EEG phase-coherence analyzer for recorded files.** Load a CSV or EDF
 recording, pick a frequency band, and PhaseScope computes the pairwise
 phase-coherence matrix and the Kuramoto order parameter r(t) timeline —
